@@ -1,0 +1,9 @@
+# Google Apps Script
+.clasp.json
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
